@@ -23,3 +23,23 @@ Initially, a triangle will be used to represent the ship, until we decide to wor
 ### Ship coordinates
 
 ![Screenshot from 2021-08-22 00-22-36](https://user-images.githubusercontent.com/10768089/130336256-56403473-7231-4905-be05-e4bd09c49ba0.png)
+
+
+### Class specification
+
+**class**
+
+```
+class Ship {
+  ...
+};
+```
+
+**attributes**
+
+- *rotation*: is in degrees, and represent the direction to where the ship should be rotated
+- *x*: x coordinates of the ship
+- *y*: y coordinates of the ship
+- *width*: width side of the ship (see ship coordinates image)
+- *height*: height side of the ship (see ship coordinates image)
+- *backgroundColor*: ship color

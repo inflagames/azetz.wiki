@@ -19,3 +19,7 @@ Initially, a triangle will be used to represent the ship, until we decide to wor
 ### Pivot of the ship
 
 ![pivot](https://user-images.githubusercontent.com/10768089/130336096-7b7969e6-7a62-4929-a48f-dd015f7eca0a.png)
+
+### Ship coordinates
+
+![Screenshot from 2021-08-22 00-22-36](https://user-images.githubusercontent.com/10768089/130336256-56403473-7231-4905-be05-e4bd09c49ba0.png)

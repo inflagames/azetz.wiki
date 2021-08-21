@@ -8,3 +8,13 @@ npm start
 ```
 
 After this command is executed, you can open the game in the browser at this link [localhost:9000](http://localhost:9000). Because we are using the liveReload from webpack, every time you change something in the code, it will automatically refresh the game in the browser.
+
+## Ship component
+
+This is the component with the logic that will be used to show the ship in the scene.
+Initially, a triangle will be used to represent the ship, until we decide to work on the design.
+
+![ship](https://user-images.githubusercontent.com/10768089/130335961-bf31efd8-a9f5-4da6-b918-4a20df8f6844.png)
+
+### Pivot of the ship
+
